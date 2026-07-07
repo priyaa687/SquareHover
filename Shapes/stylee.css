@@ -1,0 +1,31 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    
+}
+
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: rgba(137, 43, 226, 0.621);
+}
+
+#box2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(95, 226, 43);
+}
+
+#box3{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(226, 43, 64);
+}
+
+

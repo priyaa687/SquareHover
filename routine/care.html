@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priya’s Self-Care Planner</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to bottom right, #fce4ec, #fde4ea), url('https://i.ibb.co/JkZq6N1/feminine-bg.png');
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: #45245e;
+      padding: 30px;
+      margin: 0;
+      text-align: center;
+    }
+    .quote {
+      max-width: 700px;
+      margin: 20px auto;
+      background: #fff5fa;
+      border-left: 4px solid #64b5f6;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-style: italic;
+      font-size: 1.1em;
+      color: #1565c0;
+      box-shadow: 0 4px 10px rgba(100, 181, 246, 0.2);
+    }
+    .section {
+      background: #fff0f7;
+      border-radius: 20px;
+      padding: 24px;
+      max-width: 700px;
+      margin: 30px auto;
+      box-shadow: 0 0 20px rgba(100, 181, 246, 0.2);
+      border-left: 5px solid #64b5f6;
+    }
+    h1 {
+      font-size: 2em;
+      margin-bottom: 5px;
+      color: #42a5f5;
+      font-weight: 600;
+    }
+    h2 {
+      font-size: 1.4em;
+      margin-bottom: 12px;
+      color: #1e88e5;
+      text-align: left;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+    ul li {
+      background: #e3f2fd;
+      margin: 8px 0;
+      padding: 10px 15px;
+      border-radius: 12px;
+    }
+    ul li::before {
+      content: "💠 ";
+    }
+    .time {
+      display: block;
+      font-size: 0.85em;
+      color: #5e5e5e;
+      margin-top: 4px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 22px;
+      background: #64b5f6;
+      color: white;
+      border: none;
+      border-radius: 14px;
+      font-size: 1em;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(100, 181, 246, 0.4);
+    }
+    button:hover {
+      background: #2196f3;
+    }
+    .checkbox-list {
+      text-align: left;
+      font-size: 0.95em;
+    }
+    .checkbox-list label {
+      display: block;
+      margin: 6px 0;
+      padding: 8px 12px;
+      background-color: #e3f2fd;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .checkbox-list input[type="checkbox"] {
+      margin-right: 10px;
+      transform: scale(1.1);
+      accent-color: #64b5f6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="quote">
+    “Taking care of yourself is the most powerful way to begin to take care of others.” – Bryant McGill
+  </div>
+
+  <div id="planner">
+
+    <div class="section">
+      <h1>Hair Care Routine</h1>
+      <h2>🗓️ Monday & Friday | 🕒 8:00–9:00 AM</h2>
+      <ul>
+        <li>Massage scalp with warm almond + coconut oil <span class="time">10–15 mins</span></li>
+        <li>Wrap hair with towel or leave for absorption <span class="time">30 mins</span></li>
+        <li>Shampoo using gentle product (Head & Shoulders) <span class="time">5 mins</span></li>
+        <li>Use light conditioner on ends only <span class="time">3 mins</span></li>
+        <li>Dry naturally (no heat), loose braid at night</li>
+        <li>Sleep on silk/satin pillowcase to reduce breakage</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h1>Body Mail Removal Routine</h1>
+      <h2>🗓️ Wednesday & Sunday | 🕒 7:00–8:00 PM</h2>
+      <ul>
+        <li>Take warm water rinse to soften skin <span class="time">3–5 mins</span></li>
+        <li>Apply paste: besan + curd + haldi + lemon <span class="time">15 mins (let sit)</span></li>
+        <li>Rub with light pressure using fingers or loofah <span class="time">7–8 mins</span></li>
+        <li>Rinse thoroughly with lukewarm water</li>
+        <li>Pat dry and moisturize with coconut or almond oil</li>
+        <li>Repeat on elbows, neck, underarms, and back</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h1>Skin Glow Routine</h1>
+      <h2>🗓️ Daily | 🕒 Morning & Night</h2>
+      <ul>
+        <li>Morning: Wash with gentle cleanser <span class="time">2–3 mins</span></li>
+        <li>Apply serum (Vitamin C or Niacinamide) <span class="time">2 mins</span></li>
+        <li>Apply sunscreen (even indoors!) <span class="time">2 mins</span></li>
+        <li>Night: Clean face with micellar water <span class="time">2–3 mins</span></li>
+        <li>Apply aloe vera gel or night cream <span class="time">2–3 mins</span></li>
+        <li>Drink 1 glass of water before sleep</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h1>✅ Self-Care Checklist</h1>
+      <div class="checkbox-list">
+        <label><input type="checkbox" /> 2 Litres Water</label>
+        <label><input type="checkbox" /> Skincare Done</label>
+        <label><input type="checkbox" /> Hair Oiled Today</label>
+        <label><input type="checkbox" /> Body Mail Removed</label>
+        <label><input type="checkbox" /> Slept Before 11 PM</label>
+        <label><input type="checkbox" /> Ate 2 Fruits</label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h1>🌸 Menstrual Care</h1>
+      <h2>🩸 Cycle Days 1–5 | Rest & Nurture</h2>
+      <ul>
+        <li>Change sanitary pad every 4–6 hours</li>
+        <li>Use hot water bag for cramps relief <span class="time">10–15 mins</span></li>
+        <li>Avoid cold foods, prefer warm soups/khichdi</li>
+        <li>Take rest, avoid heavy exercise or washing hair</li>
+        <li>Wear loose cotton clothes for comfort</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <button onclick="generatePDF()">📥 Download Priya's Self-Care Planner PDF</button>
+
+  <script>
+    function generatePDF() {
+      const element = document.getElementById("planner");
+      html2pdf().from(element).set({
+        margin: 0.5,
+        filename: 'Priya_Self_Care_Planner.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      }).save();
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✨ Priya's Mail Removal Routine ✨</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', cursive;
+      background: linear-gradient(to bottom right, #fff0f5, #ffe4ec);
+      color: #6a1b9a;
+      text-align: center;
+      padding: 30px;
+    }
+
+    .routine-box {
+      background: #fff0fa;
+      border-radius: 25px;
+      padding: 30px;
+      max-width: 680px;
+      margin: auto;
+      box-shadow: 0 0 25px rgba(255, 105, 180, 0.3);
+      border: 2px dashed #f48fb1;
+    }
+
+    h1 {
+      font-size: 2.4em;
+      margin-bottom: 15px;
+      color: #d81b60;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+    }
+
+    ul li {
+      background: #ffe0f7;
+      margin: 12px 0;
+      padding: 14px 20px;
+      border-radius: 18px;
+      font-size: 1.1em;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+      line-height: 1.5em;
+    }
+
+    ul li strong {
+      color: #c2185b;
+    }
+
+    ul li::before {
+      content: "🌸 ";
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #ad1457;
+      font-style: italic;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: #ec407a;
+      color: white;
+      border: none;
+      border-radius: 16px;
+      font-size: 1em;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(236, 64, 122, 0.4);
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #d81b60;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="routine" class="routine-box">
+    <h1>✨ Priya's Body Mail Removal Routine ✨</h1>
+    <ul>
+      <li><strong>📅 Days to Follow:</strong> Every <span class="highlight">Wednesday</span> & <span class="highlight">Sunday</span></li>
+      <li><strong>⏰ Time:</strong> Preferably evening time (7–8 PM) when relaxed</li>
+      <li><strong>🛁 Step 1:</strong> Take a quick shower with warm water (2–3 minutes) to open up skin pores.</li>
+      <li><strong>🥣 Step 2:</strong> Make a paste of <span class="highlight">besan + curd + haldi</span>. Apply on arms, legs, neck, underarms — wherever mail is visible.</li>
+      <li><strong>🕒 Step 3:</strong> Leave the paste on for <span class="highlight">10 minutes</span>.</li>
+      <li><strong>🖐 Step 4:</strong> Gently rub the dried paste in circular motions with wet hands. You will see mail coming off visibly.</li>
+      <li><strong>🧼 Step 5:</strong> Rinse off using a mild body wash (like Pears, Dove). Use hands only, no loofah.</li>
+      <li><strong>🧖‍♀️ Step 6:</strong> Pat dry and apply <span class="highlight">light coconut oil</span> or any soft moisturizer.</li>
+      <li><strong>🚫 Important:</strong> Avoid scrubbing harshly or using soap directly after paste. Be gentle!</li>
+    </ul>
+  </div>
+
+  <button onclick="generatePDF()">📥 Download This Cute PDF</button>
+
+  <script>
+    function generatePDF() {
+      const element = document.getElementById("routine");
+      html2pdf().from(element).set({
+        margin: 1,
+        filename: 'Priya_Body_Mail_Removal_Routine.pdf',
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+      }).save();
+    }
+  </script>
+
+</body>
+</html>
